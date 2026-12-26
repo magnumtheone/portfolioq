@@ -5,13 +5,21 @@
   <!-- Page d'accueil (principale) -->
   <url>
     <loc>https://davidwawina.site/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://davidwawina.site/images/webmaster.jpg</image:loc>
       <image:title>David Mbula Wawina - Développeur Web et Consultant Digital</image:title>
     </image:image>
+  </url>
+
+  <!-- Portfolio thématique -->
+  <url>
+    <loc>https://davidwawina.site/projets/communication-digitale.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- Études de cas -->
