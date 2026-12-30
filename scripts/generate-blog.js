@@ -263,6 +263,8 @@ function buildIndexPage(posts) {
       <p>Des notes courtes sur le développement web, les outils et la manière de faire des projets digitaux utiles.</p>
     </section>
     <section class="blog-list" aria-label="Articles">
+<!-- CMS_BLOG_CARDS_START -->
+<!-- CMS_BLOG_CARDS_END -->
 ${items}
     </section>
   </main>${pageFooter}`;
