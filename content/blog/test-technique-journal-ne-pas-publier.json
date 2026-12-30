@@ -1,0 +1,10 @@
+{
+  "author": "David MBULA WAWINA",
+  "category": "Technologie",
+  "title": "Test technique journal — ne pas publier",
+  "description": "Brouillon technique pour vérifier le nouvel éditeur.",
+  "image_alt": "Couverture de test",
+  "date": "2026-12-30",
+  "body": "Brouillon technique, sans publication.\n\n![Image de test dans le corps](images/blog/cms/cms-diagnostic-20261230.png)",
+  "image": "images/blog/cms/cms-diagnostic-20261230.png"
+}
