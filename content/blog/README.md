@@ -1,0 +1,3 @@
+# Journal : articles CMS
+
+Les fichiers JSON sont créés par Decap CMS depuis `/admin/`. Choisir une couverture JPG/PNG/WebP/GIF, renseigner le texte alternatif, rédiger puis enregistrer, marquer prêt et publier. Vercel construit les articles HTML, la liste du journal, les nouveautés en accueil et le sitemap. Les anciens articles restent inchangés. Les brouillons sont stockés dans des branches GitHub d'un dépôt public : ne jamais y mettre de données confidentielles. La publication doit être réservée au propriétaire autorisé. Les médias sont dans `images/blog/cms/`. Pour tester localement : `node scripts/generate-cms-blog.mjs`. Ne pas éditer les HTML générés à la main.
