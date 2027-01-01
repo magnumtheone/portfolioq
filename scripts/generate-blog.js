@@ -198,7 +198,7 @@ function pageHead({ title, description, canonical, image }) {
   <!-- Page générée automatiquement par scripts/generate-blog.js — ne pas modifier à la main. -->
   <header class="blog-header">
     <a class="brand" href="../">DAVID <span>MBULA</span></a>
-    <nav aria-label="Navigation du blog"><a href="./">Journal</a><a href="../#work">Projets</a><a href="../ebooks/">Ebooks</a><a class="blog-header-cta" href="../#contact">Parlons-en <span>↗</span></a></nav>
+    <nav aria-label="Navigation du blog"><a href="./">Journal</a><a href="../#work">Projets</a><a href="../ebooks/">Ebooks</a><a class="blog-header-cta" href="../#contact">Parlons de votre projet <span>↗</span></a></nav>
   </header>`;
 }
 
@@ -235,7 +235,7 @@ function buildPostPage(post) {
 ${renderMarkdown(post.content)}
       </div>
       <aside class="post-cta">
-        <p>Vous avez un projet en tête ?</p>
+        <p>Parlons de votre projet.</p>
         <a href="../#contact">Construisons-le ensemble <span>↗</span></a>
       </aside>
     </article>
@@ -259,8 +259,8 @@ function buildIndexPage(posts) {
   <main class="blog-main">
     <section class="blog-intro">
       <p class="kicker">Journal</p>
-      <h1>Quelques idées<br><em>pour mieux construire.</em></h1>
-      <p>Des notes courtes sur le développement web, les outils et la manière de faire des projets digitaux utiles.</p>
+      <h1>Des idées<br><em>à partager.</em></h1>
+      <p>Notes sur le numérique, les méthodes de travail et les expériences qui m’inspirent.</p>
     </section>
     <section class="blog-list" aria-label="Articles">
 <!-- CMS_BLOG_CARDS_START -->

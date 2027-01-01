@@ -50,3 +50,25 @@ html.welcome-open { overflow: hidden; }
   .welcome-note { margin-top: .7rem; }
 }
 @media(prefers-reduced-motion: reduce) { .welcome-card { transition: none; } }
+
+/* Accueil : retrouver l'ampleur du titre d'origine, garder la charte et les animations. */
+.hero-title.welcome-hero-title {
+  font-size: clamp(3rem, 8.2vw, 8.2rem);
+  max-width: 100%;
+  line-height: .98;
+  letter-spacing: -.055em;
+}
+.hero-bottom { max-width: min(100%, 1120px); }
+.hero-bottom p { max-width: 42rem; font-size: clamp(1rem, 1.6vw, 1.35rem); line-height: 1.6; }
+.hero-actions { flex-shrink: 0; }
+@media (max-width: 900px) {
+  .hero-title.welcome-hero-title { font-size: clamp(2.7rem, 8.6vw, 6.8rem); }
+  .hero-bottom { max-width: 100%; }
+  .hero-bottom p { max-width: 100%; }
+}
+@media (max-width: 700px) {
+  .hero-title.welcome-hero-title { font-size: clamp(2.6rem, 12vw, 5.2rem); }
+  .hero-bottom p { max-width: 38rem; font-size: 1rem; }
+  .hero-bottom { margin-top: 1.25rem; }
+  .hero-meta { padding-top: 2rem; }
+}
